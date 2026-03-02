@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service definition for ZSD_ZPOGRNMIRO'
+define service ZSD_ZPOGRNMIRO {
+  expose ZC_POGRNMIRO;
+}

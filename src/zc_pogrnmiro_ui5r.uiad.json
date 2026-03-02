@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Post Data for AP invoice"
+  },
+  "ui5AppDetails": {
+    "appId": "zpomigomiro"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_8F7D485A379F2D8B23D33C964C3048A73A587928_TM",
+    "semanticObject": "ZC_POGRNMIRO",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_8F7D485A379F2D8B23D33C964C3048A73A587928_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Post Data for AP invoice",
+        "icon": "sap-icon://add-activity"
+      }
+    }
+  ]
+}

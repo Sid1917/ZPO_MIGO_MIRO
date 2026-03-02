@@ -1,0 +1,13 @@
+CLASS zbp_i_pogrnmiro DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zi_pogrnmiro.
+  PUBLIC SECTION.
+    CLASS-DATA mapped_purchase_order TYPE RESPONSE FOR MAPPED i_purchaseordertp_2.
+    CLASS-DATA mapped_material_document TYPE RESPONSE FOR MAPPED i_materialdocumenttp.
+    CLASS-DATA mapped_miro TYPE RESPONSE FOR MAPPED i_supplierinvoicetp.
+  PROTECTED SECTION.
+  PRIVATE SECTION.
+ENDCLASS.
+
+
+
+CLASS ZBP_I_POGRNMIRO IMPLEMENTATION.
+ENDCLASS.
